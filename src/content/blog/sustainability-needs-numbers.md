@@ -1,8 +1,8 @@
 ---
 title: "Why sustainability needs a more quantitative angle"
-date: 2026-11-17
+date: 2026-11-29
 summary: "Trade-offs, thresholds, delays and feedback are all quantities. A sustainability claim with no numbers in it can't be checked against them."
-draft: true
+draft: false
 ---
 
 Sustainability is usually discussed as a matter of values and commitments, and those matter. But whether something is sustainable gets decided by trade-offs, thresholds, delays and feedback, and each of those is a quantity. A claim with no quantity in it can't be wrong, which is a weakness.
