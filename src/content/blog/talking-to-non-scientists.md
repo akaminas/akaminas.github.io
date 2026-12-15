@@ -1,8 +1,8 @@
 ---
 title: "Talking about quantitative research with people who are not scientists"
-date: 2026-11-24
+date: 2026-12-15
 summary: "My rules for explaining a model to non-scientists: start from their decision, give one number with its uncertainty in words, separate measured from assumed, say what the model can't tell them."
-draft: true
+draft: false
 ---
 
 Much of what I do is mathematical, and many of the people who might use it aren't mathematicians. Explaining a quantitative result to someone who has no reason to read the methods section takes some discipline. These are the rules I try to follow, with a few cases where they bite.
